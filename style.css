@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nova+Oval&display=swap');
+
+:root {
+  --cor-fundo: #01080E;
+  --cor-principal: #cef17b;
+  --cor-secundaria: #094734;
+  --cor-destaque: #1E3226;
+  --cor-texto: #01080E;
+  --fonte-titulo: "Eagle Lake", serif;
+  --fonte-texto: "Nova Oval", system-ui;
+}
+
+body {
+  background: url('img/fundoverde.jpeg') center/cover no-repeat;
+  color: var(--cor-texto);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.caixa-principal {
+  background-color: var(--cor-principal);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  font-family: var(--fonte-texto);
+}
+
+h1 {
+  color: var(--cor-destaque);
+  font-family: var(--fonte-titulo);
+  border-radius: 15px;
+}
+
+button {
+  background-color: var(--cor-secundaria);
+  color: #ffffff;
+  border-radius: 15px;
+  padding: 15px;
+  transition: background-color 0.3s;
+  font-family: var(--fonte-texto);
+  text-align: center;
+  margin: 10px;
+  width: 80%;
+}
+
+button:hover {
+  background-color: var(--cor-destaque);
+  color: var(--cor-principal);
+}
